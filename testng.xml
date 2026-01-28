@@ -1,0 +1,12 @@
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+    <class name="testcases.Login_Page"></class>
+      <class name="testcases.PO_Acknowledgment"/>
+      <class name="testcases.Delivery_Plan"></class>
+      <class name="testcases.FOB_Shipment"></class>
+      <class name="testcases.FOB_Courier"></class>
+      <class name="testcases.Bulk_Shipment"></class>
+    </classes>
+  </test>
+</suite>
